@@ -11,6 +11,12 @@
 <style>
 body{margin:0;background:#FFFFFF}
 a{color:#8C1A22}a:hover{color:#141210}
+.officer-row{list-style:none;margin:0;padding:18px 0 0;border-top:3px solid #C9A063;display:grid;grid-template-columns:14fr 15fr 14.25fr 14.5fr 16.5fr 17.5fr 8.25fr}
+.officer{text-align:center;padding:0 4px}
+.officer-name{display:block;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(17px,1.9vw,25px);line-height:1.15}
+.officer-role{display:block;margin-top:4px;font-size:clamp(11px,1vw,13px);font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#8C1A22}
+.officer-note{display:none;margin:12px 0 0;font-size:13px;color:#4A4A4A}
+@media (max-width:700px){.officer-row{display:block}.officer-row .spacer{display:none}.officer{text-align:left;padding:12px 0;border-bottom:1px solid #C9A063}.officer-name{font-size:22px}.officer-role{font-size:13px}.officer-note{display:block}}
 </style>
 </head>
 <body>
@@ -33,20 +39,21 @@ a{color:#8C1A22}a:hover{color:#141210}
 </header>
 <section style="background: #8C1A22; color: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 88px 32px 80px">
-<p style="margin: 0 0 18px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #E2B96F">Leadership</p>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(48px, 6.5vw, 84px); line-height: 1">Club <span style="font-style: italic; color: #E2B96F">officers</span></h1>
-<p style="margin: 22px 0 0; max-width: 620px; font-size: 19px; color: #FFFFFF">Hellgate Capital is run by five student officers.</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(48px, 6.5vw, 84px); line-height: 1">Officers</h1>
 </div>
 </section>
 <section style="max-width: 1240px; margin: 0 auto; padding: 80px 32px 104px">
 <img src="img/officers.jpg" alt="The five Hellgate Capital officers standing in front of red lockers" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 62%">
-<div style="display: flex; flex-wrap: wrap; margin-top: 24px; border-top: 3px solid #C9A063">
-<div style="flex: 1 1 180px; padding: 18px 16px 0 0"><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; line-height: 1.15">Lucas Pankratz</p><p style="margin: 4px 0 0; font-size: 14px; color: #8C1A22; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Vice President</p></div>
-<div style="flex: 1 1 180px; padding: 18px 16px 0 0"><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; line-height: 1.15">Oliver Pyron</p><p style="margin: 4px 0 0; font-size: 14px; color: #8C1A22; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Secretary</p></div>
-<div style="flex: 1 1 180px; padding: 18px 16px 0 0"><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; line-height: 1.15">Davis Bodnar</p><p style="margin: 4px 0 0; font-size: 14px; color: #8C1A22; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">President</p></div>
-<div style="flex: 1 1 180px; padding: 18px 16px 0 0"><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; line-height: 1.15">Lachlan Lurgio</p><p style="margin: 4px 0 0; font-size: 14px; color: #8C1A22; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Communications</p></div>
-<div style="flex: 1 1 180px; padding: 18px 16px 0 0"><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; line-height: 1.15">Andrew Duman</p><p style="margin: 4px 0 0; font-size: 14px; color: #8C1A22; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Treasurer</p></div>
-</div>
+<p class="officer-note">Left to right</p>
+<ul class="officer-row" aria-label="Officers, left to right in the photo">
+<li class="spacer" aria-hidden="true"></li>
+<li class="officer"><span class="officer-name">Lucas Pankratz</span><span class="officer-role">Vice President</span></li>
+<li class="officer"><span class="officer-name">Oliver Pyron</span><span class="officer-role">Secretary</span></li>
+<li class="officer"><span class="officer-name">Davis Bodnar</span><span class="officer-role">President</span></li>
+<li class="officer"><span class="officer-name">Lachlan Lurgio</span><span class="officer-role">Communications</span></li>
+<li class="officer"><span class="officer-name">Andrew Duman</span><span class="officer-role">Treasurer</span></li>
+<li class="spacer" aria-hidden="true"></li>
+</ul>
 <div style="margin-top: 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
 <p style="margin: 0; font-size: 18px">Have a question for the officers?</p>
 <a href="mailto:davisbodnar28@gmail.com" style="display: inline-block; background: #8C1A22; color: #FFFFFF; border: 1px solid #8C1A22; text-decoration: none; font-weight: 600; padding: 12px 24px; border-radius: 2px">Email Davis</a>
